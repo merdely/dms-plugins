@@ -3,6 +3,7 @@ import QtQuick.Controls
 import QtQuick.Layouts
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Column {
     id: root
@@ -136,7 +137,7 @@ Column {
             id: inputRepeater
             model: root.fields
 
-            DankTextField {
+            DTextField {
                 width: modelData.width || 200
                 placeholderText: modelData.placeholder || ""
 
@@ -150,7 +151,7 @@ Column {
             }
         }
 
-        DankButton {
+        DButton {
             id: addButton
             width: root.editingIndex >= 0 ? 70 : 50
             height: 36
@@ -194,7 +195,7 @@ Column {
             }
         }
 
-        DankButton {
+        DButton {
             id: cancelButton
             width: 60
             height: 36

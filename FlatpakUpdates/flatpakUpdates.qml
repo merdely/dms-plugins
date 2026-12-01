@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -108,7 +109,7 @@ PluginComponent {
     Loader {
         id: tooltipLoader
         active: false
-        sourceComponent: DankTooltip {}
+        sourceComponent: DTooltip {}
     }
 
     component BarPillContent: Item {
@@ -126,7 +127,7 @@ PluginComponent {
             spacing: Theme.spacingXS
             horizontalItemAlignment: Grid.AlignHCenter
 
-            DankIcon {
+            DIcon {
                 id: dankIcon
                 name: {
                     if (root.isChecking)
@@ -302,7 +303,7 @@ PluginComponent {
                             }
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             id: checkForUpdatesButton
                             buttonSize: 28
                             iconName: "refresh"
@@ -372,7 +373,7 @@ PluginComponent {
                             visible: root.updateCount === 0 || root.hasError || root.isChecking
                         }
 
-                        DankListView {
+                        DListView {
                             id: packagesList
 
                             width: parent.width
@@ -460,7 +461,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 name: "file_download"
                                 size: Theme.iconSize
                                 color: Theme.primary
@@ -505,7 +506,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 name: "close"
                                 size: Theme.iconSize
                                 color: Theme.surfaceText

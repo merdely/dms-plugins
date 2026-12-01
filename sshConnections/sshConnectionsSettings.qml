@@ -3,6 +3,7 @@ import Quickshell
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -118,7 +119,7 @@ PluginSettings {
             anchors.verticalCenter: parent.verticalCenter
         }
 
-        DankTextField {
+        DTextField {
             id: historyField
             width: 80
             text: root.loadValue("max_history", default_max_history).toString()
@@ -139,7 +140,7 @@ PluginSettings {
         }
     }
 
-    DankButton {
+    DButton {
         text: "Clear Host History"
         iconName: "delete"
         backgroundColor: Theme.error
