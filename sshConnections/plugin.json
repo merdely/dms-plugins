@@ -3,6 +3,7 @@
   "name": "SSH Connections",
   "description": "SSH to configured servers from the Launcher",
   "version": "1.4.6",
+  "requires_dms": ">=2.0.0",
   "author": "Michael Erdely",
   "icon": "extension",
   "type": "launcher",
